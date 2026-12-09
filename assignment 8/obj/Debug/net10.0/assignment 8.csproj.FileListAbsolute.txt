@@ -1,0 +1,15 @@
+C:\Users\hp\source\repos\assignment 8\assignment 8\bin\Debug\net10.0\assignment 8.exe
+C:\Users\hp\source\repos\assignment 8\assignment 8\bin\Debug\net10.0\assignment 8.deps.json
+C:\Users\hp\source\repos\assignment 8\assignment 8\bin\Debug\net10.0\assignment 8.runtimeconfig.json
+C:\Users\hp\source\repos\assignment 8\assignment 8\bin\Debug\net10.0\assignment 8.dll
+C:\Users\hp\source\repos\assignment 8\assignment 8\bin\Debug\net10.0\assignment 8.pdb
+C:\Users\hp\source\repos\assignment 8\assignment 8\obj\Debug\net10.0\assignment 8.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hp\source\repos\assignment 8\assignment 8\obj\Debug\net10.0\assignment 8.AssemblyInfoInputs.cache
+C:\Users\hp\source\repos\assignment 8\assignment 8\obj\Debug\net10.0\assignment 8.AssemblyInfo.cs
+C:\Users\hp\source\repos\assignment 8\assignment 8\obj\Debug\net10.0\assignment 8.csproj.CoreCompileInputs.cache
+C:\Users\hp\source\repos\assignment 8\assignment 8\obj\Debug\net10.0\assignment 8.dll
+C:\Users\hp\source\repos\assignment 8\assignment 8\obj\Debug\net10.0\refint\assignment 8.dll
+C:\Users\hp\source\repos\assignment 8\assignment 8\obj\Debug\net10.0\assignment 8.pdb
+C:\Users\hp\source\repos\assignment 8\assignment 8\obj\Debug\net10.0\assignment 8.genruntimeconfig.cache
+C:\Users\hp\source\repos\assignment 8\assignment 8\obj\Debug\net10.0\ref\assignment 8.dll
+C:\Users\hp\source\repos\assignment 8\assignment 8\obj\Debug\net10.0\assignme.E8A29D67.Up2Date
